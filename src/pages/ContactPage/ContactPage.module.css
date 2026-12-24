@@ -3,8 +3,14 @@
     margin: 50px;
 }
 
-p {
+.neonP {
+    color: white;
+    text-shadow:
+        0 0 4px #fff,
+        0 0 10px #0ff,
+        0 0 20px #0ff;
     line-height: 1.75;
+
 }
 
 .blink {
@@ -12,12 +18,33 @@ p {
 }
 
 @keyframes blink {
-    0%, 5.56%, 11.11%, 100% { color: rgb(78, 197, 223); }
-    2.78%, 8.33%  { color: #222 }
+    0%, 5.56%, 11.11%, 100% { 
+        color: white;
+        text-shadow:
+            0 0 4px #fff,
+            0 0 10px #0ff,
+            0 0 20px #0ff,
+            0 0 40px #0ff;
+        /* pink #f0f */
+        }
+    2.78%, 8.33%  {
+        color: #222;
+        text-shadow:
+            0 0 4px transparent,
+            0 0 10px transparent,
+            0 0 20px transparent,
+            0 0 40px transparent;
+        }
 }
 
 @media (prefers-reduced-motion: reduce) {
     .blink {
         animation: none;
+        color: white;
+        text-shadow:
+            0 0 4px #fff,
+            0 0 10px #0ff,
+            0 0 20px #0ff,
+            0 0 40px #0ff;
     }
 }
