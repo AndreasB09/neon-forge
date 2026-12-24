@@ -1,0 +1,23 @@
+.SecOne {
+    width: 400px;
+    margin: 50px;
+}
+
+p {
+    line-height: 1.75;
+}
+
+.blink {
+    animation: blink 4.5s step-end infinite;
+}
+
+@keyframes blink {
+    0%, 5.56%, 11.11%, 100% { color: rgb(78, 197, 223); }
+    2.78%, 8.33%  { color: #222 }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .blink {
+        animation: none;
+    }
+}
