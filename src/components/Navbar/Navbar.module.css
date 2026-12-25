@@ -21,4 +21,9 @@ a {
 li a:hover {
     text-decoration: none;
     color: rgb(245, 31, 149);
+    /* text-shadow:
+        0 0 4px #fff,
+        0 0 10px #f0f,
+        0 0 20px #f0f,
+        0 0 40px #f0f; */
 }

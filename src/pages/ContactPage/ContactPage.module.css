@@ -3,7 +3,7 @@
     margin: 50px;
 }
 
-.neonP {
+/* .neonP {
     color: white;
     text-shadow:
         0 0 4px #fff,
@@ -14,7 +14,7 @@
 }
 
 .blink {
-    animation: blink 4.5s step-end infinite;
+    animation: blink 4.5s linear;
 }
 
 @keyframes blink {
@@ -25,7 +25,7 @@
             0 0 10px #0ff,
             0 0 20px #0ff,
             0 0 40px #0ff;
-        /* pink #f0f */
+        / pink #f0f 
         }
     2.78%, 8.33%  {
         color: #222;
@@ -47,4 +47,4 @@
             0 0 20px #0ff,
             0 0 40px #0ff;
     }
-}
+} */

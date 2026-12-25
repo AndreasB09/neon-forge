@@ -1,0 +1,36 @@
+.neon {
+    --glow:
+        0 0 2px #fff,
+        0 0 5px #0ff,
+        0 0 10px #0ff;
+    color: white;
+    text-shadow: var(--glow);
+}
+
+.blink {
+    animation: blink 4.5s linear;
+    background-color: transparent;
+}
+
+@keyframes blink {
+    0%, 5.56%, 11.11%, 100% {
+        color: white;
+        text-shadow: var(--glow);
+    }
+    2.78%, 8.33% {
+        color: #222;
+        text-shadow: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .blink {
+        animation: none;
+        color: white;
+        text-shadow:
+            0 0 4px #fff,
+            0 0 10px #0ff,
+            0 0 20px #0ff,
+            0 0 40px #0ff;
+    }
+}
