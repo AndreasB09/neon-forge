@@ -6,7 +6,9 @@ const AboutPage = () => {
       <div className={styles.AboutPage}>
         <div className={styles.sectionOne}>
           <h1>About Page</h1>
-          <img src={testImage} alt="Test" />
+          <div className={styles.imageBorder}>
+            <img src={testImage} alt="Test" />
+          </div>
         </div>
       </div>
     );
