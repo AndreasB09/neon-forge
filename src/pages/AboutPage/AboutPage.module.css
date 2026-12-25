@@ -44,3 +44,21 @@
         --angle: 360deg;
     }
 }
+
+.borderTwo {
+    padding: 5px;
+    background: conic-gradient(from var(--angle),
+        #39ff14,
+        #ffff33,
+        #39ff14);
+}
+
+.borderTwo:hover {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        --angle: 360deg;
+    }
+}
