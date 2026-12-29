@@ -16,7 +16,7 @@
     height: 400px;
     width: 300px;
     object-fit: cover;
-    /* border-radius: 5px; */
+    border-radius: 5px;
 }
 
 @property --angle {
@@ -33,7 +33,7 @@
         #f89634,
         #0e658d);
     animation: rotating 4s linear infinite;
-    /* border-radius: 5px; */
+    border-radius: 5px;
 }
 
 @keyframes rotating {
@@ -50,7 +50,9 @@
     background: conic-gradient(from var(--angle),
         #39ff14,
         #ffff33,
+        #f89634,
         #39ff14);
+    border-radius: 5px;
 }
 
 .borderTwo:hover {

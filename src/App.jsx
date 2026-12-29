@@ -4,6 +4,7 @@ import AboutPage from './pages/AboutPage/AboutPage.jsx';
 import ContactPage from './pages/ContactPage/ContactPage.jsx';
 import Header from './components/Header/Header.jsx';
 import Navbar from './components/Navbar/Navbar.jsx';
+import Footer from './components/Footer/Footer.jsx';
 
 
 function App() {
@@ -16,6 +17,7 @@ function App() {
         <Route path='about' element={<AboutPage />} />
         <Route path='contact' element={<ContactPage />} />
       </Routes>
+      <Footer />
     </Router>
   )
 }
