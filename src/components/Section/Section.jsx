@@ -14,7 +14,7 @@ const Section = ({ title, text, image, imageFirst = false }) => {
               <GlitchText text={title} />
             </h2>
             <p>
-              <GlitchText text={text} />
+              {text}
             </p>
           </div>
         </>
@@ -25,7 +25,7 @@ const Section = ({ title, text, image, imageFirst = false }) => {
               <GlitchText text={title} />
             </h2>
             <p>
-              <GlitchText text={text} />
+              {text}
             </p>
           </div>
           <div className={styles.imageContainer}>

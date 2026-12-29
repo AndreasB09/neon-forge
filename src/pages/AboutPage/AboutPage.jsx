@@ -12,8 +12,16 @@ const AboutPage = () => {
           </div>
 
           <div className={styles.borderTwo}>
-            <img src={imageTwo} alt='Second test image' />
+            <img src={imageTwo} alt="Second test image" />
           </div>
+          <p>Feautured Poject // 001</p>
+          <h2>Ghost Protocol</h2>
+          <p>
+            A neural interface designed to operate beyond the limits of
+            conventional hardware. Prototype status: unstable. User feedback:
+            classified.
+          </p>
+          <a href="">View details</a>
         </div>
       </div>
     );

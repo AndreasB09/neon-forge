@@ -9,19 +9,19 @@ const HomePage = () => {
   return (
     <div className={styles.HomePage}>
       <Section
-        title="First Section"
-        text="Lorem ipsum dolor sit amet consectetur adipisicing elit."
+        title="Beyond the Ordinary"
+        text="Technology, creativity, and a vision of what's next. Neon Forge explores the intersection of digital design and futuristic aesthetics, creating experiences that stand apart from the everyday."
         image={ImageOne}
       />
       <Section
-        title="Second Section"
-        text="Voluptatibus doloremque, molestias eos sed, eum sapiente necessitatibus."
+        title="A Different Perspective"
+        text="Inspired by the energy of neon-lit streets and the endless possibilities of tomorrow. A place where bold ideas, digital craftsmanship, and visual experimentation come together."
         image={ImageTwo}
         imageFirst={true}
       />
       <Section
-        title="Third Section"
-        text="Non atque quod iste iusto cupiditate eaque id esse enim."
+        title="Forged for the Future"
+        text="Every detail matters. From the smallest visual element to the overall experience, Neon Forge is built around the idea that technology should be expressive, immersive, and anything but ordinary."
         image={ImageThree}
       />
     </div>
