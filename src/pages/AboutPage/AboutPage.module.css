@@ -64,3 +64,18 @@
         --angle: 360deg;
     }
 }
+
+.detailsWrap {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 16rem;
+}
+
+.detailsWrap a {
+    color: #0ff;
+}
+
+.detailsWrap a:hover {
+    text-decoration: underline;
+}

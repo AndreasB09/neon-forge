@@ -21,7 +21,10 @@ const AboutPage = () => {
             conventional hardware. Prototype status: unstable. User feedback:
             classified.
           </p>
-          <a href="">View details</a>
+          <div className={styles.detailsWrap}>
+            <a href="">View details</a>
+            <p>NF-001 / 2079</p>
+          </div>
         </div>
       </div>
     );

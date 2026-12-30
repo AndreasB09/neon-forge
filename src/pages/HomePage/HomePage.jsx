@@ -4,6 +4,7 @@ import Section from "../../components/Section/Section.jsx";
 import ImageOne from "../../assets/images/border_one.jpg";
 import ImageTwo from "../../assets/images/border_two.jpg";
 import ImageThree from "../../assets/images/border_three.jpg";
+import ImageTest from '../../assets/images/image_test.jpg';
 
 const HomePage = () => {
   return (
@@ -11,7 +12,7 @@ const HomePage = () => {
       <Section
         title="Beyond the Ordinary"
         text="Technology, creativity, and a vision of what's next. Neon Forge explores the intersection of digital design and futuristic aesthetics, creating experiences that stand apart from the everyday."
-        image={ImageOne}
+        image={ImageTest}
       />
       <Section
         title="A Different Perspective"
