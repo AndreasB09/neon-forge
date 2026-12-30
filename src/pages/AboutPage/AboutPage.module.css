@@ -74,6 +74,7 @@
 
 .detailsWrap a {
     color: #0ff;
+    text-decoration: none;
 }
 
 .detailsWrap a:hover {

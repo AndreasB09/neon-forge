@@ -11,7 +11,7 @@
     border-radius: 5px;
 }
 
-h2, p {
+.section h2, p {
     color: white;
 }
 
@@ -34,4 +34,38 @@ h2, p {
   
 .glitch span {
     display: inline-block;
+}
+
+/* Image Border */
+@property --angle {
+    syntax: '<angle>';
+    initial-value: 0deg;
+    inherits: false;
+}
+
+.imageBorder {
+    padding: 5px;
+    background: conic-gradient(from var(--angle),
+        var(--color1, #0e658d),
+        var(--color2, #9b2464),
+        var(--color3, #f89634),
+        var(--color4, #0e658d));
+    animation: rotating 4s linear infinite;
+    border-radius: 5px;
+}
+
+.borderSoft {
+    --color1: #96ffff;
+    --color2: #ffc7f0;
+    --color3: #f8efa9;
+    --color4: #96ffff;
+}
+
+@keyframes rotating {
+    0% {
+        --angle: 0deg;
+    }
+    25%, 100% {
+        --angle: 360deg;
+    }
 }
