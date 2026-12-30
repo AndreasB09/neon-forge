@@ -11,15 +11,17 @@ function App() {
   return (
     <Router>
       <Header />
-      <Navbar />
-      <Routes>
-        <Route path='/' element={<HomePage />} />
-        <Route path='about' element={<AboutPage />} />
-        <Route path='contact' element={<ContactPage />} />
-      </Routes>
-      <Footer />
+      <div className='pageContent'>
+        <Navbar />
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="about" element={<AboutPage />} />
+          <Route path="contact" element={<ContactPage />} />
+        </Routes>
+        <Footer />
+      </div>
     </Router>
-  )
+  );
 }
 
 export default App;
