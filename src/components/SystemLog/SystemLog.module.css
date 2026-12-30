@@ -1,0 +1,13 @@
+.log {
+    font-family: monospace;
+    min-height: 20rem;
+}
+
+.log p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+.log .gap {
+    margin-top: 1.6em;
+}
