@@ -61,6 +61,13 @@
     --color4: #96ffff;
 }
 
+.borderReverse {
+    --color1: #9b2464;
+    --color2: #f89634;
+    --color3: #0e658d;
+    --color4: #9b2464;
+}
+
 @keyframes rotating {
     0% {
         --angle: 0deg;

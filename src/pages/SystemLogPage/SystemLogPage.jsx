@@ -1,5 +1,5 @@
 import NeonText from '../../components/NeonText/NeonText';
-import styles from './ContactPage.module.css';
+import styles from './SystemLogPage.module.css';
 
 const ContactPage = () => {
     return (

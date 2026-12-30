@@ -27,6 +27,7 @@ const HomePage = () => {
         title="Forged for the Future"
         text="Every detail matters. From the smallest visual element to the overall experience, Neon Forge is built around the idea that technology should be expressive, immersive, and anything but ordinary."
         image={ImageTestThree}
+        borderClass="borderReverse"
       />
     </div>
   );

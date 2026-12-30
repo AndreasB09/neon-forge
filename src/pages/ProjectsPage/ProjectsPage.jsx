@@ -1,4 +1,4 @@
-import styles from './AboutPage.module.css';
+import styles from './ProjectsPage.module.css';
 import testImage from '../../assets/images/image_test.jpg';
 import imageTwo from "../../assets/images/image_test_two.jpg";
 
