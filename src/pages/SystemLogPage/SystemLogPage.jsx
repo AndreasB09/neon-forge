@@ -3,7 +3,7 @@ import SystemLog from '../../components/SystemLog/SystemLog';
 
 const SystemLogPage = () => {
     return (
-      <div className={styles.ContactPage}>
+      <div className={styles.systemPage}>
         <SystemLog />
       </div>
     );

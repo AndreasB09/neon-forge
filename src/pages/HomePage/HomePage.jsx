@@ -1,9 +1,6 @@
 import styles from "./HomePage.module.css";
 import Section from "../../components/Section/Section.jsx";
 
-import ImageOne from "../../assets/images/border_one.jpg";
-import ImageTwo from "../../assets/images/border_two.jpg";
-import ImageThree from "../../assets/images/border_three.jpg";
 import ImageTest from '../../assets/images/image_test.jpg';
 import ImageTestTwo from '../../assets/images/image_test_two.jpg'
 import ImageTestThree from '../../assets/images/image_test_three.jpg'

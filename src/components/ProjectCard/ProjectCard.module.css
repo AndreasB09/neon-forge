@@ -1,0 +1,26 @@
+.cardContainer {
+    max-width: 80%;
+    margin: 40px;
+    line-height: 2;
+}
+
+.cardContainer h1 {
+    color: white;
+    font-size: 1.8rem;
+}
+
+.detailsWrap {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.detailsWrap a {
+    color: #0ff;
+    text-decoration: none;
+}
+
+.detailsWrap a:hover {
+    text-decoration: underline;
+}
